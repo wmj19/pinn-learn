@@ -1,0 +1,13 @@
+[project]
+name = "pinn-learn"
+version = "0.1.0"
+description = "A 7-day hand-written PyTorch PINN learning repository."
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "torch",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
